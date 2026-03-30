@@ -1,0 +1,8 @@
+Flask
+flask-cors
+pandas
+scikit-learn # For basic data manipulation if needed, not strictly for Prophet
+prophet # Facebook Prophet
+requests # For making HTTP requests to external APIs (dummy for now)
+python-dotenv # For environment variables
+beautifulsoup4
